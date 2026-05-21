@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3 Bedroom Rental in Porters Community | Gainesville, FL</title>
+  <style>
+    :root {
+      --green: #2f5d50;
+      --dark-green: #1f3f37;
+      --light-green: #edf4f1;
+      --cream: #faf7f0;
+      --text: #26312d;
+      --muted: #63726d;
+      --white: #ffffff;
+      --border: #d9e2de;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--green), var(--dark-green));
+      color: var(--white);
+      padding: 3rem 1.25rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.1;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.1rem;
+    }
+
+    .hero-details {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 0.6rem 1rem;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav div {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      background: var(--white);
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(31, 63, 55, 0.06);
+    }
+
+    h2 {
+      color: var(--green);
+      margin-top: 0;
+      font-size: 1.7rem;
+      line-height: 1.2;
+    }
+
+    .highlight-box {
+      background: var(--light-green);
+      border-left: 5px solid var(--green);
+      padding: 1rem;
+      border-radius: 12px;
+      margin: 1rem 0;
+    }
+
+    .requirements {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .requirements li {
+      background: var(--light-green);
+      padding: 1rem;
+      border-radius: 14px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .photo-placeholder {
+      min-height: 190px;
+      background: linear-gradient(135deg, rgba(47, 93, 80, 0.12), rgba(47, 93, 80, 0.04)), var(--light-green);
+      border: 2px dashed #9eb8af;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .video-wrapper,
+    .form-wrapper {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 16px;
+      background: var(--light-green);
+      border: 1px solid var(--border);
+    }
+
+    .video-wrapper { aspect-ratio: 16 / 9; }
+
+    .video-wrapper iframe,
+    .form-wrapper iframe {
+      width: 100%;
+      border: 0;
+    }
+
+    .video-wrapper iframe { height: 100%; }
+    .form-wrapper iframe { min-height: 760px; }
+
+    .placeholder-note {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0.5rem;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      padding: 0.85rem 1.2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      margin-top: 0.75rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 650px) {
+      header { padding: 2.25rem 1rem; }
+      section { padding: 1.15rem; border-radius: 14px; }
+      nav { position: static; }
+      .pill { width: 100%; max-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>3 Bedroom Rental in Porters Community</h1>
+    <p>Attached single-family home near Depot Park, Heartwood Soundstage, the Farmers Market, and 4th Avenue Food Park.</p>
+    <div class="hero-details">
+      <div class="pill">$1,650 / month</div>
+      <div class="pill">3 Bedrooms</div>
+      <div class="pill">Off-Street Parking</div>
+      <div class="pill">Immediate Move-In</div>
+    </div>
+  </header>
+
+  <nav>
+    <div>
+      <a href="#description">Description</a>
+      <a href="#requirements">Requirements</a>
+      <a href="#photos">Photos</a>
+      <a href="#video">Video</a>
+      <a href="#tour">Tour Request</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="description">
+      <h2>Listing Description</h2>
+      <div class="highlight-box"><strong>Ready for immediate move-in!</strong></div>
+      <p>Walk to Depot Park, the Heartland Sound Stage, Farmer’s Market and 4th Avenue Food Park! This attached single-family home in Porter Oak’s Community includes free off-street parking for renters with vehicles, but no car is required for this centrally-located neighborhood!</p>
+      <p>Recently updated kitchen and bathroom, three bedrooms and newer energy-efficient windows and water heater to help you save on utilities. Enjoy both a front and a back screened in porch! Washer and dryer hookups available.</p>
+      <p>Monthly rent is <strong>$1650</strong>. Tenants are responsible for utilities and keeping the yard free of clutter.</p>
+      <p>Security deposit <strong>($1700)</strong>, and last month’s rent due at lease signing. Pro-rated first month’s rent due prior move in.</p>
+      <p>All occupants 18 and up must complete the online application and background check. Pets considered on a case by case basis. Pet fee and some breed restrictions apply.</p>
+      <p><strong>No smoking or drug use of any kind is permitted on the premises.</strong></p>
+      <p><strong>Voucher holders welcome.</strong></p>
+    </section>
+
+    <section id="requirements">
+      <h2>Applicant Requirements</h2>
+      <ul class="requirements">
+        <li>Minimum household income of 2.75x rent</li>
+        <li>650+ credit score</li>
+        <li>Successful rental history with no prior evictions</li>
+        <li>Clean criminal history</li>
+        <li>All occupants 18+ must apply</li>
+        <li>Background check required</li>
+      </ul>
+    </section>
+
+    <section id="photos">
+      <h2>Photo Gallery</h2>
+      <p class="placeholder-note">Replace these placeholders with your rental photos once they are uploaded.</p>
+      <div class="gallery">
+        <div class="photo-placeholder">Photo Placeholder<br />Exterior</div>
+        <div class="photo-placeholder">Photo Placeholder<br />Living Area</div>
+        <div class="photo-placeholder">Photo Placeholder<br />Kitchen</div>
+        <div class="photo-placeholder">Photo Placeholder<br />Bedroom</div>
+        <div class="photo-placeholder">Photo Placeholder<br />Bathroom</div>
+        <div class="photo-placeholder">Photo Placeholder<br />Screened Porch</div>
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>Video Walkthrough</h2>
+      <p class="placeholder-note">Replace the YouTube embed URL below with your actual walkthrough video embed link.</p>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE" title="Rental Walkthrough Video" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="tour">
+      <h2>Request a Tour</h2>
+      <p>Interested applicants can request a showing by completing the form below.</p>
+      <p class="placeholder-note">Replace the Google Form embed URL below with your actual Google Form embed link.</p>
+      <div class="form-wrapper">
+        <iframe src="https://docs.google.com/forms/d/e/GOOGLE_FORM_ID_HERE/viewform?embedded=true" title="Tour Request Form">Loading…</iframe>
+      </div>
+      <a class="button" href="https://docs.google.com/forms/" target="_blank" rel="noopener">Open Tour Request Form</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Gainesville, FL Rental Listing | Porters Community</p>
+  </footer>
+</body>
+</html>
